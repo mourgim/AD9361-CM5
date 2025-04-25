@@ -118,7 +118,7 @@ GenerateClassCluster=0
 DocumentUniqueId=CGJSMQCR
 
 [Document5]
-DocumentPath=CM5&AD9361 PWR SWT Scheme.SchDoc
+DocumentPath=AD9361 PWR.SchDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -322,6 +322,23 @@ GenerateClassCluster=0
 DocumentUniqueId=
 
 [Document17]
+DocumentPath=..\..\..\..\Downloads\BALUN_2450BL15B100E.PcbLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
+[Document18]
 DocumentPath=library\Project Outputs for 2450BL15B050E\2450BL15B050E.IntLib
 AnnotationEnabled=1
 AnnotateStartValue=1
