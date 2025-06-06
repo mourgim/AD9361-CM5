@@ -1,9 +1,10 @@
-Record=TopLevelDocument|FileName=AD9361.SchDoc|SheetNumber=4
-Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=AD9361 LDO.SchDoc|SheetNumber=7
-Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=AD9361 monitor.SchDoc|SheetNumber=8
-Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=AD9361 SWT PWR.SchDoc|SheetNumber=6
+Record=TopLevelDocument|FileName=AD9361.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=AD9361 LDO.SchDoc|SheetNumber=8
+Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=AD9361 monitor.SchDoc|SheetNumber=9
+Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=AD9361 SWT PWR.SchDoc|SheetNumber=7
+Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=CM5 AD9361 connection.SchDoc|SheetNumber=4
 Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=CM5 GPIO.SchDoc|SheetNumber=2
 Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=CM5 Highspeed.SchDoc|SheetNumber=1
 Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=CM5 PCIE.SchDoc|SheetNumber=3
-Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=STM32.SchDoc|SheetNumber=9
-Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=USB C power design.SchDoc|SheetNumber=5
+Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=STM32.SchDoc|SheetNumber=10
+Record=NoMainPathDocument|SourceDocument=AD9361.SchDoc|FileName=USB C power design.SchDoc|SheetNumber=6
