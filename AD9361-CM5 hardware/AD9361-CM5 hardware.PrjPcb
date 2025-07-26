@@ -254,7 +254,7 @@ GenerateClassCluster=0
 DocumentUniqueId=PGLERPPX
 
 [Document13]
-DocumentPath=PCB1.PcbDoc
+DocumentPath=AD9361-CM5.PcbDoc
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
