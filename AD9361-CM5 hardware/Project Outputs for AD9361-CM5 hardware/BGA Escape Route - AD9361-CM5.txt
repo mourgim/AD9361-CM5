@@ -1,0 +1,97 @@
+BGA Escape Route
+Filename     : C:\Users\mohammad\Desktop\khodam 4layer pcb\AD9361-CM5\AD9361-CM5 hardware\AD9361-CM5.PcbDoc
+Date         : 9/19/2025
+Time         : 8:54:05 PM
+Time Elapsed : 00:00:00
+
+U6
+    Pad U6-B11(77.5mm,105.25mm) on Top Layer on Net TX_VCO_LDO_OUT
+    Pad U6-K11(83.9mm,105.25mm) on Top Layer on Net RX_D0_N
+    Pad U6-L10(84.7mm,104.45mm) on Top Layer on Net GND
+    Pad U6-B10(77.5mm,104.45mm) on Top Layer on Net +1V2_AD9361A
+    Pad U6-J11(83.1mm,105.25mm) on Top Layer on Net RX_D1_P
+    Pad U6-D11(79.1mm,105.25mm) on Top Layer on Net TX_D0_P
+    Pad U6-L9(84.7mm,103.65mm) on Top Layer on Net GND
+    Pad U6-B9(77.5mm,103.65mm) on Top Layer on Net +1V2_AD9361A
+    Pad U6-L4(84.7mm,99.65mm) on Top Layer on Net NetR19_2
+    Pad U6-B4(77.5mm,99.65mm) on Top Layer on Net GPIO_3
+    Pad U6-D2(79.1mm,98.05mm) on Top Layer on Net +1V2_AD9361B
+    Pad U6-K10(83.9mm,104.45mm) on Top Layer on Net RX_D1_N
+    Pad U6-C10(78.3mm,104.45mm) on Top Layer on Net GND
+    Pad U6-K3(83.9mm,98.85mm) on Top Layer on Net +1V2_AD9361A
+    Pad U6-C3(78.3mm,98.85mm) on Top Layer on Net AUXDAC2
+    Pad U6-H11(82.3mm,105.25mm) on Top Layer on Net DATA_CLK_N
+    Pad U6-E11(79.9mm,105.25mm) on Top Layer on Net TX_D1_N
+    Pad U6-L8(84.7mm,102.85mm) on Top Layer on Net GND
+    Pad U6-B8(77.5mm,102.85mm) on Top Layer on Net VDDA_GPIO
+    Pad U6-L5(84.7mm,100.45mm) on Top Layer on Net AUXADC
+    Pad U6-B5(77.5mm,100.45mm) on Top Layer on Net GPIO_2
+    Pad U6-E2(79.9mm,98.05mm) on Top Layer on Net +1V2_AD9361A
+    Pad U6-G11(81.5mm,105.25mm) on Top Layer on Net DATA_CLK_P
+    Pad U6-F11(80.7mm,105.25mm) on Top Layer on Net GND
+    Pad U6-L7(84.7mm,102.05mm) on Top Layer on Net GND
+    Pad U6-B7(77.5mm,102.05mm) on Top Layer on Net GPIO_0
+    Pad U6-L6(84.7mm,101.25mm) on Top Layer on Net AD9361_SPI_DO
+    Pad U6-B6(77.5mm,101.25mm) on Top Layer on Net GPIO_1
+    Pad U6-G2(81.5mm,98.05mm) on Top Layer on Net RX_VCO_LDO_OUT
+    Pad U6-F2(80.7mm,98.05mm) on Top Layer on Net +1V2_AD9361A
+    Pad U6-J10(83.1mm,104.45mm) on Top Layer on Net RX_D2_P
+    Pad U6-D10(79.1mm,104.45mm) on Top Layer on Net TX_D1_P
+    Pad U6-K9(83.9mm,103.65mm) on Top Layer on Net RX_D2_N
+    Pad U6-C9(78.3mm,103.65mm) on Top Layer on Net GND
+    Pad U6-K4(83.9mm,99.65mm) on Top Layer on Net +1V2_AD9361B
+    Pad U6-C4(78.3mm,99.65mm) on Top Layer on Net GND
+    Pad U6-J3(83.1mm,98.85mm) on Top Layer on Net +1V2_AD9361A
+    Pad U6-D3(79.1mm,98.85mm) on Top Layer on Net +1V2_AD9361B
+    Pad U6-H10(82.3mm,104.45mm) on Top Layer on Net GND
+    Pad U6-E10(79.9mm,104.45mm) on Top Layer on Net TX_D2_N
+    Pad U6-K8(83.9mm,102.85mm) on Top Layer on Net RX_D3_N
+    Pad U6-C8(78.3mm,102.85mm) on Top Layer on Net GND
+    Pad U6-K5(83.9mm,100.45mm) on Top Layer on Net AD9361_RESETB
+    Pad U6-C5(78.3mm,100.45mm) on Top Layer on Net CNTRL_IN0
+    Pad U6-E3(79.9mm,98.85mm) on Top Layer on Net +1V2_AD9361B
+    Pad U6-J9(83.1mm,103.65mm) on Top Layer on Net RX_D3_P
+    Pad U6-D9(79.1mm,103.65mm) on Top Layer on Net TX_D2_P
+    Pad U6-J4(83.1mm,99.65mm) on Top Layer on Net AD9361_SPI_DI
+    Pad U6-D4(79.1mm,99.65mm) on Top Layer on Net CNTRL_OUT0
+    Pad U6-G10(81.5mm,104.45mm) on Top Layer on Net FB_CLK_N
+    Pad U6-F10(80.7mm,104.45mm) on Top Layer on Net FB_CLK_P
+    Pad U6-K7(83.9mm,102.05mm) on Top Layer on Net RX_D4_N
+    Pad U6-C7(78.3mm,102.05mm) on Top Layer on Net GND
+    Pad U6-K6(83.9mm,101.25mm) on Top Layer on Net AD9361_SPI_EN
+    Pad U6-C6(78.3mm,101.25mm) on Top Layer on Net CNTRL_IN1
+    Pad U6-G3(81.5mm,98.85mm) on Top Layer on Net +1V2_AD9361B
+    Pad U6-F3(80.7mm,98.85mm) on Top Layer on Net GND
+    Pad U6-H9(82.3mm,103.65mm) on Top Layer on Net TX_FRAME_N
+    Pad U6-E9(79.9mm,103.65mm) on Top Layer on Net TX_D3_N
+    Pad U6-J8(83.1mm,102.85mm) on Top Layer on Net RX_D4_P
+    Pad U6-D8(79.1mm,102.85mm) on Top Layer on Net TX_D3_P
+    Pad U6-J5(83.1mm,100.45mm) on Top Layer on Net AD9361_SPI_CLK
+    Pad U6-D5(79.1mm,100.45mm) on Top Layer on Net CNTRL_IN3
+    Pad U6-H4(82.3mm,99.65mm) on Top Layer on Net TXNRX
+    Pad U6-E4(79.9mm,99.65mm) on Top Layer on Net CNTRL_OUT1
+    Pad U6-G9(81.5mm,103.65mm) on Top Layer on Net TX_FRAME_P
+    Pad U6-F9(80.7mm,103.65mm) on Top Layer on Net GND
+    Pad U6-J7(83.1mm,102.05mm) on Top Layer on Net RX_D5_N
+    Pad U6-D7(79.1mm,102.05mm) on Top Layer on Net TX_D4_P
+    Pad U6-J6(83.1mm,101.25mm) on Top Layer on Net CLK_OUT
+    Pad U6-D6(79.1mm,101.25mm) on Top Layer on Net CNTRL_IN2
+    Pad U6-G4(81.5mm,99.65mm) on Top Layer on Net CNTRL_OUT7
+    Pad U6-F4(80.7mm,99.65mm) on Top Layer on Net CNTRL_OUT6
+    Pad U6-H8(82.3mm,102.85mm) on Top Layer on Net RX_D5_P
+    Pad U6-E8(79.9mm,102.85mm) on Top Layer on Net TX_D4_N
+    Pad U6-H5(82.3mm,100.45mm) on Top Layer on Net SYNC_IN
+    Pad U6-E5(79.9mm,100.45mm) on Top Layer on Net CNTRL_OUT2
+    Pad U6-G8(81.5mm,102.85mm) on Top Layer on Net RX_FRAME_P
+    Pad U6-F8(80.7mm,102.85mm) on Top Layer on Net TX_D5_N
+    Pad U6-H7(82.3mm,102.05mm) on Top Layer on Net GND
+    Pad U6-E7(79.9mm,102.05mm) on Top Layer on Net TX_D5_P
+    Pad U6-H6(82.3mm,101.25mm) on Top Layer on Net GND
+    Pad U6-E6(79.9mm,101.25mm) on Top Layer on Net CNTRL_OUT3
+    Pad U6-G5(81.5mm,100.45mm) on Top Layer on Net AD9361_EN_AGC
+    Pad U6-F5(80.7mm,100.45mm) on Top Layer on Net CNTRL_OUT5
+    Pad U6-G7(81.5mm,102.05mm) on Top Layer on Net RX_FRAME_N
+    Pad U6-F7(80.7mm,102.05mm) on Top Layer on Net GND
+    Pad U6-G6(81.5mm,101.25mm) on Top Layer on Net AD9361_EN
+    Pad U6-F6(80.7mm,101.25mm) on Top Layer on Net CNTRL_OUT4
+count : 89
