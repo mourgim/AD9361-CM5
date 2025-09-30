@@ -1,0 +1,560 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\mohammad\Desktop\khodam 4layer pcb\AD9361-CM5\AD9361-CM5 hardware\AD9361-CM5.PcbDoc
+Date     : 9/30/2025
+Time     : 8:15:29 PM
+
+ERROR : More than 500 violations detected, DRC was stopped
+
+WARNING: Design contains shelved or modified (but not repoured) polygons. The result of DRC is not correct. Recommended to restore/repour all polygons and proceed with DRC again
+   Polygon named: NONET_L-01_P-001 In net +3V3_MCU On SIG4
+   Polygon named: GND1 In net GND On GND1
+   Polygon named: GND2 In net GND On GND2
+   Polygon named: GND3 In net GND On GND3
+   Polygon named: GND4 In net GND On GND4
+
+Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
+Rule Violations :0
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C101-1(2319.882mil,5925.197mil) on SIG1 And Pad C100-1(2367.126mil,5924.016mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C100-1(2367.126mil,5924.016mil) on SIG1 And Pad U13-3(2445.866mil,5924.213mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C11-1(2148.622mil,5744.094mil) on SIG5 And Pad C10-1(2150.591mil,5673.228mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C10-1(2150.591mil,5673.228mil) on SIG5 And Pad R43-1(2172.244mil,5665.354mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R26-1(2235.236mil,5936.89mil) on SIG5 And Pad C101-1(2319.882mil,5925.197mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad C11-2(2205.709mil,5744.094mil) on SIG5 And Pad C10-2(2207.677mil,5673.228mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad C10-2(2207.677mil,5673.228mil) on SIG5 And Pad U5-18(2326.772mil,5682.459mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C102-1(2760.827mil,5887.795mil) on SIG1 And Pad C103-1(2859.252mil,5885.827mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U13-12(2674.213mil,5873.032mil) on SIG1 And Pad C102-1(2760.827mil,5887.795mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC102_2 Between Pad C102-2(2792.323mil,5887.795mil) on SIG1 And Pad C103-2(2821.457mil,5885.827mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC102_2 Between Pad C102-2(2792.323mil,5887.795mil) on SIG1 And Pad R57-2(2797.244mil,5929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC102_2 Between Pad U13-13(2674.213mil,5898.622mil) on SIG1 And Pad C102-2(2792.323mil,5887.795mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C103-1(2859.252mil,5885.827mil) on SIG1 And Pad R53-1(2861.221mil,5804.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C106-1(3075.787mil,5760.63mil) on SIG5 And Pad C104-1(3117.126mil,5759.842mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C104-1(3117.126mil,5759.842mil) on SIG5 And Pad C39-1(3145.669mil,5866.142mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C105-1(3393.701mil,5572.835mil) on SIG1 And Pad C43-1(3411.417mil,5537.401mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C105-1(3393.701mil,5572.835mil) on SIG1 And Pad U12-2(3466.142mil,5655.512mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U8-23(3004.921mil,5740.157mil) on SIG1 And Pad C106-1(3075.787mil,5760.63mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC107_2 Between Pad U15-7(2954.724mil,5368.701mil) on SIG5 And Pad C107-2(3027.559mil,5346.457mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C110-1(2668.307mil,5370.079mil) on SIG5 And Pad C108-1(2668.307mil,5485.433mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad C110-2(2668.307mil,5407.874mil) on SIG5 And Pad C108-2(2668.307mil,5447.638mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C109-1(2625mil,5370.079mil) on SIG5 And Pad C110-1(2668.307mil,5370.079mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad C109-2(2625mil,5407.874mil) on SIG5 And Pad C110-2(2668.307mil,5407.874mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad U5-11(2451.399mil,5728.346mil) on SIG5 And Pad C109-2(2625mil,5407.874mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C1-1(10548.228mil,3423.228mil) on SIG1 And Pad U1-8(10704.725mil,3438.977mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-8(10446.85mil,3419.98mil) on SIG1 And Pad C1-1(10548.228mil,3423.228mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C110-1(2668.307mil,5370.079mil) on SIG5 And Pad U15-1(2740.157mil,5318.701mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad C110-2(2668.307mil,5407.874mil) on SIG5 And Pad U15-3(2740.157mil,5418.701mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C11-1(2148.622mil,5744.094mil) on SIG5 And Pad R44-1(2149.606mil,5800.197mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C111-1(3027.559mil,5459.055mil) on SIG5 And Pad S2-2(3062.992mil,5438.976mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C112-1(9966.535mil,3995.079mil) on SIG5 And Pad U17-2(10066.929mil,3986.22mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad J14-P$5(9655.512mil,2978.347mil) on SIG5 And Pad C112-2(9966.535mil,3937.992mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad J2-1(9476.378mil,4524.016mil) on Multi-Layer And Pad C112-2(9966.535mil,3937.992mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad C112-2(9966.535mil,3937.992mil) on SIG5 And Pad U17-1(10066.929mil,3948.819mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C114-1(10222.441mil,4004.921mil) on SIG5 And Pad C113-1(10279.528mil,4004.921mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad C114-2(10222.441mil,3947.835mil) on SIG5 And Pad C113-2(10279.528mil,3947.835mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad C115-+(10269.685mil,3834.646mil) on SIG5 And Pad C113-2(10279.528mil,3947.835mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U17-2(10066.929mil,3986.22mil) on SIG5 And Pad C114-1(10222.441mil,4004.921mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad U17-6(10157.086mil,3948.819mil) on SIG5 And Pad C114-2(10222.441mil,3947.835mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad J10-2(6816.929mil,3331.693mil) on SIG5 And Pad C115-+(10269.685mil,3834.646mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R36-2(2969.488mil,6389.764mil) on SIG5 And Pad C116-1(2970.079mil,6425.197mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC116_2 Between Pad R36-1(3006.89mil,6389.764mil) on SIG5 And Pad C116-2(3007.874mil,6425.197mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC1_2 Between Pad J3-4(5257.48mil,3895.472mil) on Multi-Layer And Pad C1-2(10605.315mil,3423.228mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C12-1(2255.905mil,5608.268mil) on SIG5 And Pad R47-1(2293.307mil,5673.228mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad C12-2(2312.992mil,5608.268mil) on SIG5 And Pad U5-18(2326.772mil,5682.459mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad C13-2(2589.567mil,5790.354mil) on SIG5 And Pad Q1-2(2646.653mil,5789.37mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad U5-23(2300.57mil,5787.401mil) on SIG5 And Pad C13-2(2589.567mil,5790.354mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad C14-2(2591.535mil,5946.85mil) on SIG5 And Pad Q2-2(2646.653mil,5944.882mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad U5-11(2451.399mil,5728.346mil) on SIG5 And Pad C14-2(2591.535mil,5946.85mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C15-1(2759.843mil,6199.606mil) on SIG5 And Pad C16-1(2759.843mil,6317.323mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C17-1(2716.535mil,6199.606mil) on SIG5 And Pad C15-1(2759.843mil,6199.606mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C15-1(2759.843mil,6199.606mil) on SIG5 And Pad U7-1(2823.819mil,6185.039mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad C15-2(2759.843mil,6237.401mil) on SIG5 And Pad C16-2(2759.843mil,6279.528mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad C17-2(2716.535mil,6237.401mil) on SIG5 And Pad C15-2(2759.843mil,6237.401mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad C15-2(2759.843mil,6237.401mil) on SIG5 And Pad U7-2(2823.819mil,6235.039mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C16-1(2759.843mil,6317.323mil) on SIG5 And Via (2909.449mil,6303.346mil) from SIG1 to SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad Q2-2(2646.653mil,5944.882mil) on SIG5 And Pad C17-2(2716.535mil,6237.401mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad R70-1(2231.299mil,6196.85mil) on SIG5 And Pad C17-2(2716.535mil,6237.401mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C18-1(3107.284mil,6325.984mil) on SIG5 And Pad Y2-4(3130.905mil,6257.874mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (2952.756mil,6303.346mil) from SIG1 to SIG5 And Pad C18-1(3107.284mil,6325.984mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC18_2 Between Pad U7-6(3038.386mil,6285.039mil) on SIG5 And Pad C18-2(3107.284mil,6288.189mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC19_2 Between Pad R72-1(2948.819mil,6122.047mil) on SIG5 And Pad C19-2(3000mil,6122.047mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C21-1(2952.756mil,7304.134mil) on SIG5 And Pad C58-1(2967.716mil,7366.142mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC21_2 Between Pad C21-2(2952.756mil,7247.047mil) on SIG5 And Pad R20-2(2957.677mil,7202.756mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net SD_PWR_ON Between Pad J7-P$4(9208.025mil,4887.795mil) on SIG5 And Pad C2-2(9702.756mil,5040.354mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C22-1(2893.701mil,7665.355mil) on SIG5 And Pad C97-1(2933.071mil,7632.677mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC23_1 Between Pad R21-1(2508.858mil,7309.055mil) on SIG1 And Pad C23-1(2559.055mil,7317.913mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC24_1 Between Pad R23-1(4590.551mil,7899.606mil) on SIG1 And Pad C24-1(4593.504mil,7848.425mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC25_1 Between Pad T1-3(2746.063mil,3875.984mil) on SIG1 And Pad C25-1(2800.197mil,3877.953mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net RX1A_N Between Pad C25-2(2857.283mil,3877.953mil) on SIG1 And Pad U6-M2(3281.496mil,3212.598mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC26_1 Between Pad T1-4(2746.063mil,3946.85mil) on SIG1 And Pad C26-1(2800.197mil,3937.008mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TX1A_N Between Pad C29-2(2851.378mil,3366.142mil) on SIG1 And Pad U6-M8(3092.52mil,3212.598mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC30_1 Between Pad T3-4(2740.157mil,3435.039mil) on SIG1 And Pad C30-1(2794.291mil,3427.165mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C3-1(8238.189mil,3361.22mil) on SIG5 And Pad C6--(8246.063mil,3196.851mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C3-1(8238.189mil,3361.22mil) on SIG5 And Pad U4-2(8326.969mil,3340.551mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC31_1 Between Pad T4-3(2751.968mil,2728.347mil) on SIG1 And Pad C31-1(2806.102mil,2738.189mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad C3-2(8238.189mil,3304.134mil) on SIG5 And Pad U4-1(8326.969mil,3303.15mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC32_1 Between Pad T4-4(2751.968mil,2799.213mil) on SIG1 And Pad C32-1(2806.102mil,2797.244mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C74-1(2851.575mil,6712.598mil) on SIG5 And Pad C34-1(2857.283mil,6631.89mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C36-2(3124.016mil,6070.866mil) on SIG1 And Pad C35-2(3289.37mil,6070.866mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad Y2-2(3288.386mil,6163.386mil) on SIG1 And Pad C35-2(3289.37mil,6070.866mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net MCU_OSC_P Between Pad C36-1(3181.102mil,6070.866mil) on SIG1 And Pad U8-4(3212.599mil,5987.205mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net MCU_OSC_P Between Pad Y2-1(3130.905mil,6163.386mil) on SIG1 And Pad C36-1(3181.102mil,6070.866mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C36-2(3124.016mil,6070.866mil) on SIG1 And Pad U8-8(3133.858mil,5987.205mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C92-1(3452.756mil,7352.362mil) on SIG5 And Pad C37-1(3531.496mil,7359.842mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C39-1(3145.669mil,5866.142mil) on SIG5 And Pad C38-1(3188.583mil,5864.173mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C38-1(3188.583mil,5864.173mil) on SIG5 And Pad C42-1(3227.953mil,5864.173mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C39-1(3145.669mil,5866.142mil) on SIG5 And Pad C41-1(3145.866mil,5905.512mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C40-1(3353.058mil,5531.496mil) on SIG5 And Pad C43-1(3411.417mil,5537.401mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C4-1(8498.031mil,3363.189mil) on SIG5 And Pad C5-1(8561.024mil,3361.22mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U8-8(3133.858mil,5987.205mil) on SIG1 And Pad C41-1(3145.866mil,5905.512mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C44-1(3338.583mil,6437.795mil) on SIG5 And Pad C45-1(3383.858mil,6437.008mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C46-1(2897.638mil,7507.48mil) on SIG5 And Pad C52-1(2932.086mil,7507.48mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C46-1(2897.638mil,7507.48mil) on SIG5 And Pad C86-1(2897.638mil,7544.488mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net VDDA_GPIO Between Pad C46-2(2897.638mil,7482.283mil) on SIG5 And Pad C52-2(2932.086mil,7482.283mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C47-1(3533.465mil,6874.016mil) on SIG5 And Pad C49-1(3588.583mil,6840.551mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C59-1(3200.787mil,6670.079mil) on SIG5 And Pad C50-1(3253.937mil,6646.654mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C66-1(3501.968mil,7544.488mil) on SIG5 And Pad C51-1(3541.339mil,7533.465mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C52-1(2932.086mil,7507.48mil) on SIG5 And Pad C54-1(2933.071mil,7416.535mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C52-1(2932.086mil,7507.48mil) on SIG5 And Pad C55-1(2966.535mil,7507.48mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net VDDA_GPIO Between Pad C52-2(2932.086mil,7482.283mil) on SIG5 And Pad C54-2(2933.071mil,7441.732mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net VDDA_GPIO Between Pad C52-2(2932.086mil,7482.283mil) on SIG5 And Pad C55-2(2966.535mil,7482.283mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C54-1(2933.071mil,7416.535mil) on SIG5 And Pad C53-1(2968.504mil,7416.535mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C58-1(2967.716mil,7366.142mil) on SIG5 And Pad C53-1(2968.504mil,7416.535mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net VDDA_GPIO Between Pad C54-2(2933.071mil,7441.732mil) on SIG5 And Pad C53-2(2968.504mil,7441.732mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net VDDA_GPIO Between Pad FB1-2(2875.984mil,7428.192mil) on SIG5 And Pad C54-2(2933.071mil,7441.732mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C57-1(3496.063mil,7733.268mil) on SIG5 And Pad C56-1(3549.213mil,7733.268mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C65-1(3157.48mil,6670.079mil) on SIG5 And Pad C59-1(3200.787mil,6670.079mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C62-1(3225.591mil,7692.913mil) on SIG5 And Pad C60-1(3235.039mil,7732.283mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C62-1(3225.591mil,7692.913mil) on SIG5 And Pad C61-1(3313.78mil,7692.913mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C61-1(3313.78mil,7692.913mil) on SIG5 And Pad C63-1(3314.173mil,7657.79mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C64-1(3225.591mil,7657.48mil) on SIG5 And Pad C62-1(3225.591mil,7692.913mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C95-1(3140.945mil,7694.882mil) on SIG5 And Pad C62-1(3225.591mil,7692.913mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R19-1(3471.457mil,7450.787mil) on SIG5 And Pad C66-1(3501.968mil,7544.488mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net STM32_NRST Between Pad J24-4(3472.441mil,5277.559mil) on Multi-Layer And Pad C67-1(3490.157mil,5374.016mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C69-1(2267.716mil,6904.331mil) on SIG5 And Pad C68-1(2269.685mil,6861.417mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC68_2 Between Pad C68-2(2269.685mil,6823.622mil) on SIG5 And Pad U10-1(2314.961mil,6838.583mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C69-1(2267.716mil,6904.331mil) on SIG5 And Pad U10-3(2314.961mil,6901.575mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C7-1(9517.717mil,2900.591mil) on SIG5 And Pad J14-P$2(9618.11mil,2879.921mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C73-1(2472.441mil,7021.654mil) on SIG5 And Pad C71-1(2517.323mil,6954.724mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C77-1(2515.748mil,6874.803mil) on SIG5 And Pad C71-1(2517.323mil,6954.724mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C71-2(2555.118mil,6954.724mil) on SIG5 And Pad C72-2(2559.055mil,6912.598mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C73-2(2547.244mil,7021.654mil) on SIG5 And Pad C71-2(2555.118mil,6954.724mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad C7-2(9517.717mil,2957.677mil) on SIG5 And Pad J14-P$4(9580.709mil,2978.347mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad U4-1(8326.969mil,3303.15mil) on SIG5 And Pad C7-2(9517.717mil,2957.677mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C77-1(2515.748mil,6874.803mil) on SIG5 And Pad C72-1(2559.055mil,6874.803mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C77-2(2515.748mil,6912.598mil) on SIG5 And Pad C72-2(2559.055mil,6912.598mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C73-2(2547.244mil,7021.654mil) on SIG5 And Pad C88-2(3131.89mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C74-1(2851.575mil,6712.598mil) on SIG5 And Pad C79-1(2898.425mil,6712.598mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C74-1(2851.575mil,6712.598mil) on SIG5 And Pad U11-3(2868.11mil,6753.937mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C75-1(2750mil,6795.276mil) on SIG5 And Pad C78-1(2750mil,6897.638mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C75-1(2750mil,6795.276mil) on SIG5 And Pad U11-3(2868.11mil,6753.937mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C80-1(2824.803mil,6949.606mil) on SIG5 And Pad C76-1(2912.598mil,6950.787mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C76-1(2912.598mil,6950.787mil) on SIG5 And Pad C81-1(2912.598mil,6996.063mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad U10-6(2464.567mil,6901.575mil) on SIG5 And Pad C77-2(2515.748mil,6912.598mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C78-1(2750mil,6897.638mil) on SIG5 And Pad C80-1(2824.803mil,6949.606mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC79_2 Between Pad U11-1(2931.102mil,6753.937mil) on SIG5 And Pad C79-2(2936.22mil,6712.598mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J14-P$2(9618.11mil,2879.921mil) on SIG5 And Pad C8-1(9716.535mil,2936.024mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C83-1(3292.52mil,7179.134mil) on SIG5 And Pad C82-1(3292.52mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C83-2(3317.717mil,7179.134mil) on SIG5 And Pad C82-2(3317.717mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C87-2(3168.635mil,7214.567mil) on SIG5 And Pad C82-2(3317.717mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C94-1(3230.577mil,7179.134mil) on SIG5 And Pad C83-1(3292.52mil,7179.134mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C83-1(3292.52mil,7179.134mil) on SIG5 And Pad R17-1(3392.716mil,7181.102mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C85-1(2933.071mil,7544.488mil) on SIG5 And Pad C84-1(2967.52mil,7544.488mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C85-2(2933.071mil,7569.685mil) on SIG5 And Pad C84-2(2967.52mil,7569.685mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C84-2(2967.52mil,7569.685mil) on SIG5 And Pad C88-2(3131.89mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C86-1(2897.638mil,7544.488mil) on SIG5 And Pad C85-1(2933.071mil,7544.488mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C85-1(2933.071mil,7544.488mil) on SIG5 And Pad C97-1(2933.071mil,7632.677mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C86-2(2897.638mil,7569.685mil) on SIG5 And Pad C85-2(2933.071mil,7569.685mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C88-1(3106.693mil,7214.567mil) on SIG5 And Pad C87-1(3193.832mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C89-1(3193.832mil,7179.134mil) on SIG5 And Pad C87-1(3193.832mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C87-1(3193.832mil,7214.567mil) on SIG5 And Pad C90-1(3230.577mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C88-2(3131.89mil,7214.567mil) on SIG5 And Pad C87-2(3168.635mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad C89-2(3168.635mil,7179.134mil) on SIG5 And Pad C87-2(3168.635mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C91-1(3069.343mil,7214.961mil) on SIG5 And Pad C88-1(3106.693mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C94-1(3230.577mil,7179.134mil) on SIG5 And Pad C90-1(3230.577mil,7214.567mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C9-1(2188.11mil,5867.244mil) on SIG5 And Pad R26-1(2235.236mil,5936.89mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R48-1(2178.15mil,5914.37mil) on SIG1 And Pad C9-1(2188.11mil,5867.244mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C93-1(3069.343mil,7187.401mil) on SIG5 And Pad C91-1(3069.343mil,7214.961mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC9_2 Between Pad C9-2(2188.11mil,5810.158mil) on SIG5 And Pad U5-24(2300.57mil,5807.087mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C96-1(3417.323mil,7352.362mil) on SIG5 And Pad C92-1(3452.756mil,7352.362mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C92-1(3452.756mil,7352.362mil) on SIG5 And Pad R19-1(3471.457mil,7450.787mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C99-1(3140.945mil,7659.997mil) on SIG5 And Pad C95-1(3140.945mil,7694.882mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C97-1(2933.071mil,7632.677mil) on SIG5 And Pad C98-1(2968.504mil,7632.677mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetD1_2 Between Pad D1-2(10059.055mil,2622.048mil) on SIG1 And Pad R2-1(10061.024mil,2679.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetD2_1 Between Pad R6-1(10177.165mil,2682.087mil) on SIG1 And Pad D2-1(10179.134mil,2619.088mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net VDDA_GPIO Between Pad R51-2(2672.244mil,5629.921mil) on SIG1 And Pad FB1-2(2875.984mil,7428.192mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad J10-4(6797.244mil,3331.693mil) on SIG5 And Pad J10-2(6816.929mil,3331.693mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad J10-70(6147.638mil,3331.693mil) on SIG5 And Pad J10-4(6797.244mil,3331.693mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad J10-72(6127.953mil,3331.693mil) on SIG5 And Pad J10-70(6147.638mil,3331.693mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +3V3_M2 Between Pad J10-74(6108.268mil,3331.693mil) on SIG5 And Pad J10-72(6127.953mil,3331.693mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-1(10629.921mil,3663.386mil) on SIG1 And Pad J1-4(10629.921mil,3722.441mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-10(10629.921mil,3840.551mil) on SIG1 And Pad J1-13(10629.921mil,3899.606mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-7(10629.921mil,3781.496mil) on SIG1 And Pad J1-10(10629.921mil,3840.551mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_D2_N Between Pad U16-133(4866.535mil,3080.709mil) on SIG1 And Pad J1-11(10629.921mil,3860.236mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_D2_P Between Pad U16-135(4866.535mil,3064.961mil) on SIG1 And Pad J1-12(10629.921mil,3879.921mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-13(10629.921mil,3899.606mil) on SIG1 And Pad J1-16(10629.921mil,3958.662mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_D3_N Between Pad U16-139(4866.535mil,3033.465mil) on SIG1 And Pad J1-14(10629.921mil,3919.291mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_D3_P Between Pad U16-141(4866.535mil,3017.716mil) on SIG1 And Pad J1-15(10629.921mil,3938.976mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-16(10629.921mil,3958.662mil) on SIG1 And Pad J1-19(10629.921mil,4017.717mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USB3-1-RX_N Between Pad J11-A10(3732.283mil,4579.921mil) on SIG1 And Pad U16-157(4866.535mil,2891.732mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USB3-1-RX_P Between Pad J11-A11(3712.598mil,4579.921mil) on SIG1 And Pad U16-159(4866.535mil,2875.984mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USB3-1-TX_N Between Pad J11-A3(3889.764mil,4579.921mil) on SIG1 And Pad U16-169(4866.535mil,2797.244mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad J11-A9(3751.968mil,4579.921mil) on SIG1 And Pad J11-A4(3870.079mil,4579.921mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad J11-A4(3870.079mil,4579.921mil) on SIG1 And Pad J8-A9(4576.772mil,4511.024mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USB3-1-D_N Between Pad J11-A7(3791.339mil,4579.921mil) on SIG1 And Pad U16-165(4866.535mil,2828.74mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad U16-77(3527.953mil,2734.252mil) on SIG1 And Pad J11-A9(3751.968mil,4579.921mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_D0_N Between Pad U16-115(4866.535mil,3222.441mil) on SIG1 And Pad J1-2(10629.921mil,3683.071mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetJ12_01 Between Pad U16-35(3527.953mil,3064.961mil) on SIG1 And Pad J12-01(9109.449mil,4997.244mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SDA1 Between Pad J6-21(9009.843mil,5452.756mil) on SIG1 And Pad J12-04(9209.449mil,5097.244mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J13-17(5527.559mil,3230.315mil) on SIG1 And Pad J13-11(5527.559mil,3324.803mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J13-11(5527.559mil,3324.803mil) on SIG1 And Pad J13-8(5527.559mil,3372.047mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI1_CEC Between Pad U16-149(4866.535mil,2954.724mil) on SIG1 And Pad J13-13(5527.559mil,3293.307mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI1_SCL Between Pad U16-147(4866.535mil,2970.472mil) on SIG1 And Pad J13-15(5527.559mil,3261.811mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI1_HOTPLUG Between Pad U16-143(4866.535mil,3001.968mil) on SIG1 And Pad J13-19(5527.559mil,3198.819mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J13-5(5527.559mil,3419.291mil) on SIG1 And Pad J13-2(5527.559mil,3466.535mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J13-2(5527.559mil,3466.535mil) on SIG1 And Pad J13-S3(5572.835mil,3554.134mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net HDMI1_D1_P Between Pad U16-152(4987.795mil,2938.976mil) on SIG1 And Pad J13-4(5527.559mil,3435.039mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J13-8(5527.559mil,3372.047mil) on SIG1 And Pad J13-5(5527.559mil,3419.291mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI1_D0_P Between Pad U16-158(4987.795mil,2891.732mil) on SIG1 And Pad J13-7(5527.559mil,3387.795mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J1-4(10629.921mil,3722.441mil) on SIG1 And Pad J1-7(10629.921mil,3781.496mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad J14-P$4(9580.709mil,2978.347mil) on SIG5 And Pad J14-P$5(9655.512mil,2978.347mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetJ15_1 Between Pad R22-1(2471.457mil,7267.717mil) on SIG1 And Pad J15-1(4057.087mil,7192.913mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J15-2(4117.126mil,7134.842mil) on SIG1 And Pad J15-4(4117.126mil,7250.984mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J15-4(4117.126mil,7250.984mil) on SIG1 And Pad J15-3(4177.165mil,7192.913mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_D1_P Between Pad U16-123(4866.535mil,3159.449mil) on SIG1 And Pad J1-6(10629.921mil,3761.811mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J16-2(3498.019mil,8565.941mil) on SIG1 And Pad J16-4(3498.019mil,8682.083mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J16-4(3498.019mil,8682.083mil) on SIG1 And Pad J16-3(3558.058mil,8624.012mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetJ17_1 Between Pad J17-1(3189.949mil,8624.012mil) on SIG1 And Pad R24-1(4543.307mil,7936.024mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J17-2(3249.988mil,8565.941mil) on SIG1 And Pad J17-4(3249.988mil,8682.083mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J17-4(3249.988mil,8682.083mil) on SIG1 And Pad J17-3(3310.027mil,8624.012mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_C_N Between Pad U16-127(4866.535mil,3127.953mil) on SIG1 And Pad J1-8(10629.921mil,3801.181mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net RX1A Between Pad J18-1(2275.591mil,3877.953mil) on Multi-Layer And Pad T1-1(2694.882mil,3875.984mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY0_C_P Between Pad U16-129(4866.535mil,3112.205mil) on SIG1 And Pad J1-9(10629.921mil,3820.866mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-8(10704.725mil,3438.977mil) on SIG1 And Pad J1-P1(10736.22mil,3572.835mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TX1A Between Pad J20-1(2268.11mil,3362.598mil) on Multi-Layer And Pad T3-1(2688.976mil,3364.173mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad J8-A4(4694.882mil,4511.024mil) on SIG1 And Pad J2-1(9476.378mil,4524.016mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TX2A Between Pad J21-1(2268.11mil,2727.559mil) on Multi-Layer And Pad T4-1(2700.787mil,2728.347mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad J23-A9(2885.827mil,2061.811mil) on SIG5 And Pad J23-A4(3003.937mil,2061.811mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad Q1-2(2646.653mil,5789.37mil) on SIG5 And Pad J23-A4(3003.937mil,2061.811mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USBC_CC1 Between Pad U5-14(2405.512mil,5682.459mil) on SIG5 And Pad J23-A5(2984.252mil,2061.811mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net TACHO Between Pad U16-16(3649.213mil,3222.441mil) on SIG1 And Pad J2-4(9476.378mil,4824.016mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net STM32_SWDIO Between Pad U8-38(3321.851mil,5740.157mil) on SIG1 And Pad J24-3(3372.441mil,5277.559mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net STM32_NRST Between Pad S2-3(2944.882mil,5222.441mil) on SIG1 And Pad J24-4(3472.441mil,5277.559mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TRD0_P Between Pad U16-12(3649.213mil,3253.937mil) on SIG1 And Pad J3-1(5157.48mil,3745.472mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TRD0_P Between Pad J3-1(5157.48mil,3745.472mil) on Multi-Layer And Pad U2-2(10427.165mil,3387.106mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TRD3_N Between Pad J3-10(5257.48mil,4195.472mil) on Multi-Layer And Pad U1-5(10744.095mil,3406.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TRD3_N Between Pad U16-5(3527.953mil,3301.181mil) on SIG1 And Pad J3-10(5257.48mil,4195.472mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TR1_TAP Between Pad J3-12(5406.693mil,3845.472mil) on Multi-Layer And Pad J4-01(8880.315mil,4998.425mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TR2_TAP Between Pad J3-13(5406.693mil,4095.472mil) on Multi-Layer And Pad J4-02(8880.315mil,5098.425mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetJ3_16 Between Pad J3-16(5667.323mil,3809.055mil) on Multi-Layer And Pad R4-2(10903.543mil,3383.858mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetJ3_18 Between Pad J3-18(5667.323mil,4231.89mil) on Multi-Layer And Pad R5-2(10902.559mil,3452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetC1_2 Between Pad J3-5(5157.48mil,3945.472mil) on Multi-Layer And Pad J3-4(5257.48mil,3895.472mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TRD1_N Between Pad U16-6(3649.213mil,3301.181mil) on SIG1 And Pad J3-6(5257.48mil,3995.472mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TRD1_N Between Pad J3-6(5257.48mil,3995.472mil) on Multi-Layer And Pad U2-5(10486.22mil,3387.106mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TRD2_P Between Pad J3-7(5157.48mil,4045.472mil) on Multi-Layer And Pad U1-2(10685.04mil,3406.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TRD2_P Between Pad U16-11(3527.953mil,3253.937mil) on SIG1 And Pad J3-7(5157.48mil,4045.472mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net TRD3_P Between Pad J3-9(5157.48mil,4145.472mil) on Multi-Layer And Pad U1-4(10724.409mil,3406.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TRD3_P Between Pad U16-3(3527.953mil,3316.929mil) on SIG1 And Pad J3-9(5157.48mil,4145.472mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SD_DAT3 Between Pad U16-61(3527.953mil,2860.236mil) on SIG1 And Pad J5-1(6375.984mil,4438.976mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net SD_PWR_ON Between Pad J5-4(6375.984mil,4734.252mil) on SIG5 And Pad J7-P$1(9282.828mil,4789.37mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net SD_PWR_ON Between Pad U16-75(3527.953mil,2750mil) on SIG1 And Pad J5-4(6375.984mil,4734.252mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net SD_DAT0 Between Pad U16-63(3527.953mil,2844.488mil) on SIG1 And Pad J5-7(6375.984mil,5026.575mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net SD_DAT2 Between Pad U16-69(3527.953mil,2797.244mil) on SIG1 And Pad J5-9(6375.984mil,4340.551mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J6-4(9344.488mil,5452.756mil) on SIG1 And Pad J6-1(9403.543mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J6-13(9167.323mil,5452.756mil) on SIG1 And Pad J6-10(9226.378mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J6-10(9226.378mil,5452.756mil) on SIG1 And Pad J6-7(9285.433mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY1_D2_N Between Pad U16-193(4866.535mil,2608.268mil) on SIG1 And Pad J6-11(9206.693mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY1_D2_P Between Pad U16-195(4866.535mil,2592.52mil) on SIG1 And Pad J6-12(9187.008mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J6-16(9108.268mil,5452.756mil) on SIG1 And Pad J6-13(9167.323mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY1_D3_N Between Pad U16-194(4987.795mil,2608.268mil) on SIG1 And Pad J6-14(9147.638mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J6-19(9049.213mil,5452.756mil) on SIG1 And Pad J6-16(9108.268mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetJ6_17 Between Pad R7-2(8977.362mil,5346.457mil) on SIG5 And Pad J6-17(9088.583mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY1_D0_N Between Pad U16-175(4866.535mil,2750mil) on SIG1 And Pad J6-2(9383.858mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J6-7(9285.433mil,5452.756mil) on SIG1 And Pad J6-4(9344.488mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY1_D1_P Between Pad U16-183(4866.535mil,2687.008mil) on SIG1 And Pad J6-6(9305.118mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY1_C_N Between Pad U16-189(4866.535mil,2639.764mil) on SIG1 And Pad J6-8(9265.748mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net DPHY1_C_P Between Pad U16-187(4866.535mil,2655.512mil) on SIG1 And Pad J6-9(9246.063mil,5452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net SD_PWR_ON Between Pad J7-P$4(9208.025mil,4887.795mil) on SIG5 And Pad J7-P$1(9282.828mil,4789.37mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net USB3-0-TX_P Between Pad J8-A2(4734.252mil,4511.024mil) on SIG1 And Pad U16-142(4987.795mil,3017.716mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad J8-A9(4576.772mil,4511.024mil) on SIG1 And Pad J8-A4(4694.882mil,4511.024mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI0_D2_P Between Pad U16-170(4987.795mil,2797.244mil) on SIG1 And Pad J9-1(5531.496mil,2874.016mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI0_CLK_P Between Pad U16-188(4987.795mil,2655.512mil) on SIG1 And Pad J9-10(5531.496mil,2732.284mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J9-17(5531.496mil,2622.047mil) on SIG1 And Pad J9-11(5531.496mil,2716.535mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J9-11(5531.496mil,2716.535mil) on SIG1 And Pad J9-8(5531.496mil,2763.78mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI0_CLK_N Between Pad U16-190(4987.795mil,2639.764mil) on SIG1 And Pad J9-12(5531.496mil,2700.787mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI0_SCL Between Pad U16-199(4866.535mil,2561.024mil) on SIG1 And Pad J9-15(5531.496mil,2653.543mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI0_HOTPLUG Between Pad U16-153(4866.535mil,2923.228mil) on SIG1 And Pad J9-19(5531.496mil,2590.551mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J9-5(5531.496mil,2811.024mil) on SIG1 And Pad J9-2(5531.496mil,2858.268mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J9-2(5531.496mil,2858.268mil) on SIG1 And Pad J9-S3(5576.772mil,2945.866mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net HDMI0_D1_P Between Pad U16-176(4987.795mil,2750mil) on SIG1 And Pad J9-4(5531.496mil,2826.772mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad J9-8(5531.496mil,2763.78mil) on SIG1 And Pad J9-5(5531.496mil,2811.024mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net HDMI0_D1_N Between Pad U16-178(4987.795mil,2734.252mil) on SIG1 And Pad J9-6(5531.496mil,2795.276mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-1(10275.984mil,4303.15mil) on Multi-Layer And Pad P1-3(10375.984mil,4303.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net NetP1_10 Between Pad U16-101(4866.535mil,3332.677mil) on SIG1 And Pad P1-10(10675.984mil,4403.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-11(10775.984mil,4303.15mil) on Multi-Layer And Pad P1-13(10875.984mil,4303.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-9(10675.984mil,4303.15mil) on Multi-Layer And Pad P1-11(10775.984mil,4303.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net PWR_BUT Between Pad S1-4(9836.614mil,2730.315mil) on SIG1 And Pad P1-14(10875.984mil,4403.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-3(10375.984mil,4303.15mil) on Multi-Layer And Pad P1-5(10475.984mil,4303.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-5(10475.984mil,4303.15mil) on Multi-Layer And Pad P1-7(10575.984mil,4303.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net SYNC_OUT Between Pad U16-18(3649.213mil,3206.693mil) on SIG1 And Pad P1-6(10475.984mil,4403.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-7(10575.984mil,4303.15mil) on Multi-Layer And Pad P1-9(10675.984mil,4303.15mil) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad R28-2(2409.449mil,6196.85mil) on SIG5 And Pad Q3-2(2428.15mil,6139.764mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad U5-23(2300.57mil,5787.401mil) on SIG5 And Pad Q3-2(2428.15mil,6139.764mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetQ3_3 Between Pad Q4-3(2231.299mil,6045.276mil) on SIG5 And Pad Q3-3(2390.748mil,6045.276mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R33-1(2540.354mil,5691.929mil) on SIG5 And Pad Q5-2(2642.716mil,5651.575mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad Q5-2(2642.716mil,5651.575mil) on SIG5 And Pad R55-1(2672.244mil,5673.228mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetQ5_3 Between Pad Q5-3(2741.142mil,5614.173mil) on SIG5 And Pad R32-1(2793.307mil,5612.205mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net ISNK_COARSE Between Pad R11-1(2426.299mil,5936.89mil) on SIG5 And Pad R15-2(2426.299mil,5974.291mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net ISNK_COARSE Between Pad U5-5(2405.512mil,5833.289mil) on SIG5 And Pad R11-1(2426.299mil,5936.89mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GPIO_VREF Between Pad U16-78(3649.213mil,2734.252mil) on SIG1 And Pad R1-2(9339.915mil,4825.788mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R15-1(2463.701mil,5974.291mil) on SIG5 And Pad R14-1(2538.386mil,5952.874mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U13-3(2445.866mil,5924.213mil) on SIG1 And Pad R15-1(2463.701mil,5974.291mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetR18_2 Between Pad U6-K5(3187.008mil,3149.606mil) on SIG1 And Pad R18-2(3492.126mil,7371.063mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetJ15_1 Between Pad R21-2(2471.457mil,7309.055mil) on SIG1 And Pad R22-1(2471.457mil,7267.717mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetJ17_1 Between Pad R24-1(4543.307mil,7936.024mil) on SIG1 And Pad R23-2(4590.551mil,7937.008mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R25-1(2199.803mil,5952.874mil) on SIG5 And Pad R26-1(2235.236mil,5936.89mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net VBUS_FET_EN Between Pad R27-1(2321.85mil,5934.055mil) on SIG5 And Pad U5-3(2366.142mil,5833.289mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad R31-1(2371.181mil,6196.85mil) on SIG5 And Pad R28-2(2409.449mil,6196.85mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net SAFE_POWER_EN Between Pad R30-1(2361.22mil,5934.055mil) on SIG5 And Pad U5-4(2385.827mil,5833.289mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetR3_2 Between Pad R67-1(2904.528mil,5527.559mil) on SIG5 And Pad R3-2(2941.929mil,5527.559mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetR3_2 Between Pad R3-2(2941.929mil,5527.559mil) on SIG5 And Pad U15-5(2954.724mil,5468.701mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC116_2 Between Pad R36-1(3006.89mil,6389.764mil) on SIG5 And Pad R35-2(3043.307mil,6389.764mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetC116_2 Between Pad U7-5(3038.386mil,6335.039mil) on SIG5 And Pad R35-2(3043.307mil,6389.764mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Via (2952.756mil,6303.346mil) from SIG1 to SIG5 And Pad R36-2(2969.488mil,6389.764mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetR37_2 Between Pad U8-44(3321.851mil,5858.268mil) on SIG1 And Pad R37-2(3722.441mil,5784.449mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net INTERFACE_ADC Between Pad R41-1(2209.646mil,5624.016mil) on SIG1 And Pad R43-2(2209.646mil,5665.354mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R43-1(2172.244mil,5665.354mil) on SIG1 And Pad R47-1(2293.307mil,5673.228mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net INTERFACE_ADC Between Pad R43-2(2209.646mil,5665.354mil) on SIG1 And Pad R60-2(2212.598mil,5714.567mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R44-1(2149.606mil,5800.197mil) on SIG1 And Pad R48-1(2178.15mil,5914.37mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad R45-2(2293.307mil,5631.89mil) on SIG1 And Pad U10-6(2464.567mil,6901.575mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad R45-2(2293.307mil,5631.89mil) on SIG1 And Pad U6-K3(3250mil,3149.606mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad R46-2(2134.843mil,5916.339mil) on SIG1 And Pad R70-1(2231.299mil,6196.85mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R47-1(2293.307mil,5673.228mil) on SIG1 And Pad R56-1(2420.276mil,5677.165mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R47-1(2293.307mil,5673.228mil) on SIG1 And Pad U5-19(2300.57mil,5708.661mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net ADJ_ADC Between Pad R53-2(2861.221mil,5841.535mil) on SIG1 And Pad R49-1(2894.685mil,5841.535mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net ETH_LEDY Between Pad U16-15(3527.953mil,3222.441mil) on SIG1 And Pad R5-1(10845.472mil,3452.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net VDDA_ADC Between Pad R51-1(2709.646mil,5629.921mil) on SIG1 And Pad R55-2(2709.646mil,5673.228mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net VDDA_GPIO Between Pad R51-2(2672.244mil,5629.921mil) on SIG1 And Pad U6-B8(3092.52mil,2897.638mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R54-1(2812.992mil,5690.945mil) on SIG1 And Pad R53-1(2861.221mil,5804.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net ADJ_ADC Between Pad R65-2(2820.866mil,5840.551mil) on SIG1 And Pad R53-2(2861.221mil,5841.535mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R55-1(2672.244mil,5673.228mil) on SIG1 And Pad R54-1(2812.992mil,5690.945mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net VDDA_ADC Between Pad R55-2(2709.646mil,5673.228mil) on SIG1 And Pad R63-2(2714.567mil,5728.346mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR58_1 Between Pad R58-1(2239.173mil,5902.559mil) on SIG1 And Pad U13-4(2445.866mil,5898.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR59_1 Between Pad R59-1(2196.85mil,5788.386mil) on SIG1 And Pad U13-5(2445.866mil,5873.032mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR60_1 Between Pad R60-1(2155.512mil,5714.567mil) on SIG1 And Pad U13-6(2445.866mil,5847.441mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR62_1 Between Pad R62-1(2415.354mil,5728.346mil) on SIG1 And Pad U13-8(2445.866mil,5796.26mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR65_1 Between Pad U13-11(2674.213mil,5847.441mil) on SIG1 And Pad R65-1(2763.78mil,5840.551mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR69_1 Between Pad R69-1(3358.268mil,5623.031mil) on SIG1 And Pad U12-6(3407.874mil,5635.827mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR69_1 Between Pad U5-12(2451.399mil,5708.661mil) on SIG5 And Pad R69-1(3358.268mil,5623.031mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR69_1 Between Pad U8-43(3321.851mil,5838.583mil) on SIG1 And Pad R69-1(3358.268mil,5623.031mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR71_1 Between Pad R71-1(10142.717mil,4092.52mil) on SIG5 And Pad U17-5(10157.086mil,3986.22mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U17-2(10066.929mil,3986.22mil) on SIG5 And Pad R71-2(10085.63mil,4092.52mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net NetR72_2 Between Pad R72-2(2911.417mil,6122.047mil) on SIG5 And Pad U7-7(3038.386mil,6235.039mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-2(8326.969mil,3340.551mil) on SIG5 And Pad R8-2(8359.252mil,3438.977mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net PWR_BUT Between Pad S1-3(9836.614mil,2513.78mil) on SIG1 And Pad S1-4(9836.614mil,2730.315mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net PWR_BUT Between Pad U16-92(3649.213mil,2624.016mil) on SIG1 And Pad S1-4(9836.614mil,2730.315mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net STM32_NRST Between Pad S2-3(2944.882mil,5222.441mil) on SIG1 And Pad S2-4(2944.882mil,5438.976mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net STM32_NRST Between Pad S2-4(2944.882mil,5438.976mil) on SIG1 And Pad U8-7(3153.543mil,5987.205mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GPIO12 Between Pad U16-31(3527.953mil,3096.457mil) on SIG1 And Pad T10-1(9139.326mil,4510.827mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T11-5(8996.063mil,4572.835mil) on SIG5 And Pad T10-5(9113.735mil,4581.693mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T10-5(9113.735mil,4581.693mil) on SIG5 And Pad T14-5(9155.512mil,4582.677mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GPIO8 Between Pad U16-39(3527.953mil,3033.465mil) on SIG1 And Pad T11-1(9021.654mil,4501.968mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T6-5(8962.598mil,4633.858mil) on SIG1 And Pad T11-5(8996.063mil,4572.835mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GPIO15 Between Pad U16-51(3527.953mil,2938.976mil) on SIG1 And Pad T12-1(4649.606mil,7334.646mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net TX_D2_P Between Pad U6-D9(3061.024mil,2960.63mil) on SIG1 And Pad T12-4(4598.425mil,7405.512mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T5-5(4620.079mil,7301.181mil) on SIG1 And Pad T12-5(4624.016mil,7405.512mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T19-5(8751.968mil,4047.244mil) on SIG5 And Pad T13-5(8909.449mil,4047.244mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T13-5(8909.449mil,4047.244mil) on SIG5 And Pad T20-5(9078.74mil,4047.244mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T13-5(8909.449mil,4047.244mil) on SIG5 And Pad T8-5(8909.449mil,4185.039mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net RX_D3_N Between Pad U6-K8(3092.52mil,3149.606mil) on SIG1 And Pad T15-3(8832.677mil,4572.835mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net RX_D3_P Between Pad U6-J9(3061.024mil,3118.11mil) on SIG1 And Pad T15-4(8832.677mil,4501.969mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GPIO17 Between Pad U16-50(3649.213mil,2954.724mil) on SIG1 And Pad T17-1(8834.646mil,4159.449mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad T17-5(8809.055mil,4230.315mil) on SIG5 And Pad T8-5(8909.449mil,4185.039mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net TX_D4_N Between Pad U6-E8(3092.52mil,2992.126mil) on SIG1 And Pad T18-4(9374.016mil,4141.732mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net RX_D5_N Between Pad U6-J7(3124.016mil,3118.11mil) on SIG1 And Pad T19-4(8751.968mil,4021.653mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net TX_D5_N Between Pad U6-F8(3092.52mil,3023.622mil) on SIG1 And Pad T20-4(9078.74mil,4021.654mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net RX_D0_P Between Pad U6-J12(2966.535mil,3118.11mil) on SIG1 And Pad T5-4(4645.669mil,7301.181mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TX_D0_P Between Pad U6-D11(2998.032mil,2960.63mil) on SIG1 And Pad T6-3(9033.465mil,4659.449mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TX_D0_N Between Pad U6-E12(2966.535mil,2992.126mil) on SIG1 And Pad T6-4(8962.598mil,4659.449mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net TX_FRAME_P Between Pad U6-G9(3061.024mil,3055.118mil) on SIG1 And Pad T7-3(9228.346mil,4157.48mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net TX_FRAME_N Between Pad U6-H9(3061.024mil,3086.614mil) on SIG1 And Pad T7-4(9157.48mil,4157.48mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net RX_D1_N Between Pad U6-K10(3029.528mil,3149.606mil) on SIG1 And Pad T8-3(8980.315mil,4159.449mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net TX_D1_P Between Pad U6-D10(3029.528mil,2960.63mil) on SIG1 And Pad T9-4(9332.677mil,4553.15mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad U10-6(2464.567mil,6901.575mil) on SIG5 And Pad U10-5(2464.567mil,6933.071mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U14-4(3433.071mil,5751.772mil) on SIG1 And Pad U12-2(3466.142mil,5655.512mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetR69_1 Between Pad U12-6(3407.874mil,5635.827mil) on SIG1 And Pad U14-5(3641.732mil,5751.772mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-3(10704.725mil,3406.102mil) on SIG1 And Pad U1-8(10704.725mil,3438.977mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU8_14 Between Pad U13-1(2445.866mil,5975.394mil) on SIG1 And Pad U8-14(3004.921mil,5917.323mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU8_17 Between Pad U13-14(2674.213mil,5924.213mil) on SIG1 And Pad U8-17(3004.921mil,5858.268mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU8_16 Between Pad U13-15(2674.213mil,5949.803mil) on SIG1 And Pad U8-16(3004.921mil,5877.953mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU8_15 Between Pad U13-16(2674.213mil,5975.394mil) on SIG1 And Pad U8-15(3004.921mil,5897.638mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU8_45 Between Pad U8-45(3321.851mil,5877.953mil) on SIG1 And Pad U14-1(3433.071mil,5901.772mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU8_46 Between Pad U8-46(3321.851mil,5897.638mil) on SIG1 And Pad U14-2(3433.071mil,5851.772mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU8_2 Between Pad U8-2(3251.969mil,5987.205mil) on SIG1 And Pad U14-3(3433.071mil,5801.772mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad U15-2(2740.157mil,5368.701mil) on SIG5 And Pad U15-3(2740.157mil,5418.701mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-1(3527.953mil,3332.677mil) on SIG1 And Pad U16-2(3649.213mil,3332.677mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-7(3527.953mil,3285.433mil) on SIG1 And Pad U16-1(3527.953mil,3332.677mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-107(4866.535mil,3285.433mil) on SIG1 And Pad U16-108(4987.795mil,3285.433mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-113(4866.535mil,3238.189mil) on SIG1 And Pad U16-107(4866.535mil,3285.433mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-114(4987.795mil,3238.189mil) on SIG1 And Pad U16-108(4987.795mil,3285.433mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-119(4866.535mil,3190.945mil) on SIG1 And Pad U16-113(4866.535mil,3238.189mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-120(4987.795mil,3190.945mil) on SIG1 And Pad U16-114(4987.795mil,3238.189mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-125(4866.535mil,3143.701mil) on SIG1 And Pad U16-119(4866.535mil,3190.945mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-126(4987.795mil,3143.701mil) on SIG1 And Pad U16-120(4987.795mil,3190.945mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-131(4866.535mil,3096.457mil) on SIG1 And Pad U16-125(4866.535mil,3143.701mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-132(4987.795mil,3096.457mil) on SIG1 And Pad U16-126(4987.795mil,3143.701mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-23(3527.953mil,3159.449mil) on SIG1 And Pad U16-13(3527.953mil,3238.189mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-13(3527.953mil,3238.189mil) on SIG1 And Pad U16-7(3527.953mil,3285.433mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-137(4866.535mil,3049.213mil) on SIG1 And Pad U16-131(4866.535mil,3096.457mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-138(4987.795mil,3049.213mil) on SIG1 And Pad U16-132(4987.795mil,3096.457mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-144(4987.795mil,3001.968mil) on SIG1 And Pad U16-138(4987.795mil,3049.213mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-22(3649.213mil,3175.197mil) on SIG1 And Pad U16-14(3649.213mil,3238.189mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-14(3649.213mil,3238.189mil) on SIG1 And Pad U16-8(3649.213mil,3285.433mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-150(4987.795mil,2954.724mil) on SIG1 And Pad U16-144(4987.795mil,3001.968mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-156(4987.795mil,2907.48mil) on SIG1 And Pad U16-150(4987.795mil,2954.724mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-155(4866.535mil,2907.48mil) on SIG1 And Pad U16-156(4987.795mil,2907.48mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-161(4866.535mil,2860.236mil) on SIG1 And Pad U16-155(4866.535mil,2907.48mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-162(4987.795mil,2860.236mil) on SIG1 And Pad U16-156(4987.795mil,2907.48mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-167(4866.535mil,2812.992mil) on SIG1 And Pad U16-161(4866.535mil,2860.236mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-168(4987.795mil,2812.992mil) on SIG1 And Pad U16-162(4987.795mil,2860.236mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-173(4866.535mil,2765.748mil) on SIG1 And Pad U16-167(4866.535mil,2812.992mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-174(4987.795mil,2765.748mil) on SIG1 And Pad U16-168(4987.795mil,2812.992mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-179(4866.535mil,2718.504mil) on SIG1 And Pad U16-173(4866.535mil,2765.748mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-180(4987.795mil,2718.504mil) on SIG1 And Pad U16-174(4987.795mil,2765.748mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-185(4866.535mil,2671.26mil) on SIG1 And Pad U16-179(4866.535mil,2718.504mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-186(4987.795mil,2671.26mil) on SIG1 And Pad U16-180(4987.795mil,2718.504mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-191(4866.535mil,2624.016mil) on SIG1 And Pad U16-185(4866.535mil,2671.26mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-192(4987.795mil,2624.016mil) on SIG1 And Pad U16-186(4987.795mil,2671.26mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-197(4866.535mil,2576.772mil) on SIG1 And Pad U16-191(4866.535mil,2624.016mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-198(4987.795mil,2576.772mil) on SIG1 And Pad U16-192(4987.795mil,2624.016mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-8(3649.213mil,3285.433mil) on SIG1 And Pad U16-2(3649.213mil,3332.677mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-32(3649.213mil,3096.457mil) on SIG1 And Pad U16-22(3649.213mil,3175.197mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-33(3527.953mil,3080.709mil) on SIG1 And Pad U16-23(3527.953mil,3159.449mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net AD9361_SPI_CLK Between Pad U8-21(3004.921mil,5779.527mil) on SIG1 And Pad U16-25(3527.953mil,3143.701mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net AD9361_SPI_DO Between Pad U8-27(3094.488mil,5670.275mil) on SIG1 And Pad U16-27(3527.953mil,3127.953mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-42(3649.213mil,3017.716mil) on SIG1 And Pad U16-32(3649.213mil,3096.457mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-43(3527.953mil,3001.968mil) on SIG1 And Pad U16-33(3527.953mil,3080.709mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-52(3649.213mil,2938.976mil) on SIG1 And Pad U16-42(3649.213mil,3017.716mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-53(3527.953mil,2923.228mil) on SIG1 And Pad U16-43(3527.953mil,3001.968mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GPIO27 Between Pad U8-39(3321.851mil,5759.842mil) on SIG1 And Pad U16-48(3649.213mil,2970.472mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net AD9361_SPI_EN Between Pad U8-5(3192.914mil,5987.205mil) on SIG1 And Pad U16-49(3527.953mil,2954.724mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-60(3649.213mil,2875.984mil) on SIG1 And Pad U16-52(3649.213mil,2938.976mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-59(3527.953mil,2875.984mil) on SIG1 And Pad U16-53(3527.953mil,2923.228mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-65(3527.953mil,2828.74mil) on SIG1 And Pad U16-59(3527.953mil,2875.984mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-66(3649.213mil,2828.74mil) on SIG1 And Pad U16-60(3649.213mil,2875.984mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-71(3527.953mil,2781.496mil) on SIG1 And Pad U16-65(3527.953mil,2828.74mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U16-74(3649.213mil,2765.748mil) on SIG1 And Pad U16-66(3649.213mil,2828.74mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad U16-79(3527.953mil,2718.504mil) on SIG1 And Pad U16-77(3527.953mil,2734.252mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad U16-81(3527.953mil,2702.756mil) on SIG1 And Pad U16-79(3527.953mil,2718.504mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad U16-83(3527.953mil,2687.008mil) on SIG1 And Pad U16-81(3527.953mil,2702.756mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad U16-85(3527.953mil,2671.26mil) on SIG1 And Pad U16-83(3527.953mil,2687.008mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +5V_CM5 Between Pad U16-87(3527.953mil,2655.512mil) on SIG1 And Pad U16-85(3527.953mil,2671.26mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU16_88 Between Pad U16-90(3649.213mil,2639.764mil) on SIG1 And Pad U16-88(3649.213mil,2655.512mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-3(10446.85mil,3387.106mil) on SIG1 And Pad U2-8(10446.85mil,3419.98mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USBC_CC1 Between Pad U5-15(2385.827mil,5682.459mil) on SIG5 And Pad U5-14(2405.512mil,5682.459mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net +USB_VBUS Between Pad U5-23(2300.57mil,5787.401mil) on SIG5 And Pad U5-18(2326.772mil,5682.459mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-19(2300.57mil,5708.661mil) on SIG5 And Pad U5-22(2300.57mil,5767.717mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-22(2300.57mil,5767.717mil) on SIG5 And Pad U5-25(2375.984mil,5757.874mil) on SIG5 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-A6(3155.512mil,2866.142mil) on SIG1 And Pad U6-A4(3218.504mil,2866.142mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-A4(3218.504mil,2866.142mil) on SIG1 And Pad U6-C4(3218.504mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C7(3124.016mil,2929.134mil) on SIG1 And Pad U6-A6(3155.512mil,2866.142mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-B2(3281.496mil,2897.638mil) on SIG1 And Pad U6-B1(3312.992mil,2897.638mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-B1(3312.992mil,2897.638mil) on SIG1 And Pad U6-C1(3312.992mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad U6-B10(3029.528mil,2897.638mil) on SIG1 And Pad U6-B9(3061.024mil,2897.638mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-B12(2966.535mil,2897.638mil) on SIG1 And Pad U6-C12(2966.535mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GPIO_2 Between Pad U8-20(3004.921mil,5799.212mil) on SIG1 And Pad U6-B5(3187.008mil,2897.638mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GPIO_1 Between Pad U8-19(3004.921mil,5818.898mil) on SIG1 And Pad U6-B6(3155.512mil,2897.638mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GPIO_0 Between Pad U8-18(3004.921mil,5838.583mil) on SIG1 And Pad U6-B7(3124.016mil,2897.638mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad U6-B9(3061.024mil,2897.638mil) on SIG1 And Pad U6-E2(3281.496mil,2992.126mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C2(3281.496mil,2929.134mil) on SIG1 And Pad U6-C1(3312.992mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C1(3312.992mil,2929.134mil) on SIG1 And Pad U6-D1(3312.992mil,2960.63mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C11(2998.032mil,2929.134mil) on SIG1 And Pad U6-C10(3029.528mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C10(3029.528mil,2929.134mil) on SIG1 And Pad U6-C9(3061.024mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C12(2966.535mil,2929.134mil) on SIG1 And Pad U6-C11(2998.032mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C12(2966.535mil,2929.134mil) on SIG1 And Pad U6-D12(2966.535mil,2960.63mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C4(3218.504mil,2929.134mil) on SIG1 And Pad U6-C2(3281.496mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C8(3092.52mil,2929.134mil) on SIG1 And Pad U6-C7(3124.016mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-C9(3061.024mil,2929.134mil) on SIG1 And Pad U6-C8(3092.52mil,2929.134mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-D1(3312.992mil,2960.63mil) on SIG1 And Pad U6-E1(3312.992mil,2992.126mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net CNTRL_OUT0 Between Pad U8-11(3074.803mil,5987.205mil) on SIG1 And Pad U6-D4(3218.504mil,2960.63mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net CNTRL_IN3 Between Pad U6-D5(3187.008mil,2960.63mil) on SIG1 And Pad U8-32(3192.914mil,5670.275mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net CNTRL_IN2 Between Pad U8-29(3133.858mil,5670.275mil) on SIG1 And Pad U6-D6(3155.512mil,2960.63mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-E1(3312.992mil,2992.126mil) on SIG1 And Pad U6-F1(3312.992mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad U6-E2(3281.496mil,2992.126mil) on SIG1 And Pad U6-F2(3281.496mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net CNTRL_OUT2 Between Pad U8-10(3094.488mil,5987.205mil) on SIG1 And Pad U6-E5(3187.008mil,2992.126mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net CNTRL_OUT3 Between Pad U8-22(3004.921mil,5759.842mil) on SIG1 And Pad U6-E6(3155.512mil,2992.126mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-F3(3250mil,3023.622mil) on SIG1 And Pad U6-F1(3312.992mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-F11(2998.032mil,3023.622mil) on SIG1 And Pad U6-F9(3061.024mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-G12(2966.535mil,3055.118mil) on SIG1 And Pad U6-F11(2998.032mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad U6-J3(3250mil,3118.11mil) on SIG1 And Pad U6-F2(3281.496mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-F3(3250mil,3023.622mil) on SIG1 And Pad U6-H3(3250mil,3086.614mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net CNTRL_OUT5 Between Pad U8-25(3055.118mil,5670.275mil) on SIG1 And Pad U6-F5(3187.008mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net CNTRL_OUT4 Between Pad U8-26(3074.803mil,5670.275mil) on SIG1 And Pad U6-F6(3155.512mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-F9(3061.024mil,3023.622mil) on SIG1 And Pad U6-F7(3124.016mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-F7(3124.016mil,3023.622mil) on SIG1 And Pad U6-H7(3124.016mil,3086.614mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-H10(3029.528mil,3086.614mil) on SIG1 And Pad U6-F9(3061.024mil,3023.622mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-H2(3281.496mil,3086.614mil) on SIG1 And Pad U6-H1(3312.992mil,3086.614mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-H1(3312.992mil,3086.614mil) on SIG1 And Pad U6-J1(3312.992mil,3118.11mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-H3(3250mil,3086.614mil) on SIG1 And Pad U6-H2(3281.496mil,3086.614mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-H7(3124.016mil,3086.614mil) on SIG1 And Pad U6-H6(3155.512mil,3086.614mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-H7(3124.016mil,3086.614mil) on SIG1 And Pad U6-L7(3124.016mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-J2(3281.496mil,3118.11mil) on SIG1 And Pad U6-J1(3312.992mil,3118.11mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-J1(3312.992mil,3118.11mil) on SIG1 And Pad U6-K1(3312.992mil,3149.606mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-J2(3281.496mil,3118.11mil) on SIG1 And Pad U6-K2(3281.496mil,3149.606mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net +1V2_AD9361A Between Pad U6-J3(3250mil,3118.11mil) on SIG1 And Pad U6-K3(3250mil,3149.606mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-K1(3312.992mil,3149.606mil) on SIG1 And Pad U6-L1(3312.992mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-K12(2966.535mil,3149.606mil) on SIG1 And Pad U6-L12(2966.535mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L2(3281.496mil,3181.102mil) on SIG1 And Pad U6-L1(3312.992mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L11(2998.032mil,3181.102mil) on SIG1 And Pad U6-L10(3029.528mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L10(3029.528mil,3181.102mil) on SIG1 And Pad U6-L9(3061.024mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L12(2966.535mil,3181.102mil) on SIG1 And Pad U6-L11(2998.032mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L3(3250mil,3181.102mil) on SIG1 And Pad U6-L2(3281.496mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-M4(3218.504mil,3212.598mil) on SIG1 And Pad U6-L3(3250mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L8(3092.52mil,3181.102mil) on SIG1 And Pad U6-L7(3124.016mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L7(3124.016mil,3181.102mil) on SIG1 And Pad U6-M6(3155.512mil,3212.598mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-L9(3061.024mil,3181.102mil) on SIG1 And Pad U6-L8(3092.52mil,3181.102mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net NetU6_M12 Between Pad U6-M12(2966.535mil,3212.598mil) on SIG1 And Pad Y1-1(3197.835mil,7811.024mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U6-M6(3155.512mil,3212.598mil) on SIG1 And Pad U6-M4(3218.504mil,3212.598mil) on SIG1 
+   Violation between Un-Routed Net Constraint: Net USB_SUPPLY Between Pad U7-2(2823.819mil,6235.039mil) on SIG5 And Pad U7-3(2823.819mil,6285.039mil) on SIG5 
+Rule Violations :500
+
+Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=5mil) (Max=60mil) (Preferred=10mil) (All)
+Rule Violations :0
+
+Processing Rule : Width Constraint (Min=4.546mil) (Max=8.244mil) (Preferred=4.987mil) (InNetClass('50'))
+Rule Violations :0
+
+Processing Rule : Routing Topology Rule(Topology=Shortest) (All)
+Rule Violations :0
+
+Processing Rule : Power Plane Connect Rule(Direct Connect )(Expansion=20mil) (Conductor Width=10mil) (Air Gap=10mil) (Entries=4) (All)
+Rule Violations :0
+
+Processing Rule : Hole Size Constraint (Min=1mil) (Max=100mil) (All)
+Rule Violations :0
+
+Processing Rule : Hole To Hole Clearance (Gap=10mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Minimum Solder Mask Sliver (Gap=6mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Silk To Solder Mask (Clearance=6mil) (IsPad),(All)
+Rule Violations :0
+
+Processing Rule : Silk to Silk (Clearance=4mil) (All),(All)
+Rule Violations :0
+
+Processing Rule : Net Antennae (Tolerance=0mil) (All)
+Rule Violations :0
+
+Processing Rule : Height Constraint (Min=0mil) (Max=1000mil) (Prefered=500mil) (All)
+Rule Violations :0
+
+
+Violations Detected : 500
+Waived Violations : 0
+Time Elapsed        : 00:00:01

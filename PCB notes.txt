@@ -1,0 +1,16 @@
+1- stack up 
+2- resize board to 100x65 mm 
+3- add differential pair to remaining nets 
+4- better route RF antenna 
+5- switch dog-bone to via in pad fanout
+6- type C routing 
+7- HDMI routing 
+8- move LAN to top for optimize routing 
+9- jumper footprint (triangle)
+10- add test point 
+11- bigger tracks in general 
+12- teardrops 
+13- P1 header be close to MCU '
+14- mid connector via stitching
+15- plane (where to put power)
+16- antennas are near each other
